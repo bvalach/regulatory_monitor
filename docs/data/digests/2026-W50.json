@@ -1,0 +1,117 @@
+{
+  "id": "2026-W50",
+  "desde": "2026-12-07",
+  "hasta": "2026-12-13",
+  "generado_en": "2026-12-15T07:14:41Z",
+  "estado_fuentes": {
+    "BOE": {
+      "estado": "ok",
+      "items": 1596
+    },
+    "EUR-Lex": {
+      "estado": "ok",
+      "items": 137
+    },
+    "EFSA": {
+      "estado": "degradada",
+      "items": 0,
+      "detalle": "HTTP Error 429: Too Many Requests"
+    }
+  },
+  "sin_novedades": false,
+  "temas": [
+    {
+      "id": "higiene_seguridad",
+      "etiqueta": "Higiene y seguridad alimentaria",
+      "items": [
+        {
+          "id": "celex-32026R2779",
+          "fuente": "EUR-Lex",
+          "tipo": "reglamento",
+          "titulo": "Reglamento de Ejecución (UE) 2026/2779 de la Comisión, de 10 de diciembre de 2026, por el que se modifican los anexos V, XIV y XV del Reglamento de Ejecución (UE) 2021/404 en lo que concierne a las entradas correspondientes a Canadá, Japón, el Reino Unido y los Estados Unidos en las listas de terceros países, territorios, o zonas de estos, desde los que se permite la entrada en la Unión de partidas de aves de corral y productos reproductivos de aves de corral, carne fresca de aves de corral y aves de caza, y productos cárnicos de aves de corral",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32026R2779",
+          "fecha_publicacion": "2026-12-10",
+          "fecha_captura": "2026-12-15T07:14:41Z",
+          "temas": [
+            "higiene_seguridad"
+          ],
+          "terminos": [
+            "carne",
+            "productos carnicos"
+          ],
+          "score": 32,
+          "extracto": "Reglamento de Ejecución (UE) 2026/2779 de la Comisión, de 10 de diciembre de 2026, por el que se modifican los anexos V, XIV y XV del Reglamento de Ejecución (UE) 2021/404 en lo que concierne a las entradas correspondientes a Canadá, Japón, el Reino Unido y los Estados Unidos en las listas de terceros países, territorios, o zonas de estos, desde los que se permite la entrada en la Unión de partidas de aves de corral y productos reproductivos de aves de corral, carne fresca de aves de corral y aves de caza, y productos cárnicos de aves de corral"
+        }
+      ]
+    },
+    {
+      "id": "aditivos_contaminantes",
+      "etiqueta": "Aditivos y contaminantes",
+      "items": [
+        {
+          "id": "celex-32026R2714",
+          "fuente": "EUR-Lex",
+          "tipo": "reglamento",
+          "titulo": "Reglamento de Ejecución (UE) 2026/2714 de la Comisión, de 11 de diciembre de 2026, por el que se modifica el Reglamento de Ejecución (UE) 2024/251 en lo que respecta a la adición de números de acceso de cepa relativos a los preparados de Lactiplantibacillus plantarum CNCM I-3235, Pediococcus acidilactici CNCM I-3237, Pediococcus pentosaceus NCIMB 12455 y Acidipropionibacterium acidipropionici CNCM I-4661, así como de Lentilactobacillus hilgardii CNCM I-4785 y Lentilactobacillus buchneri CNCM I-4323/NCIMB 40788 como aditivos en los piensos para todas las especies animales",
+          "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32026R2714",
+          "fecha_publicacion": "2026-12-11",
+          "fecha_captura": "2026-12-15T07:14:41Z",
+          "temas": [
+            "aditivos_contaminantes"
+          ],
+          "terminos": [
+            "aditivos"
+          ],
+          "score": 14,
+          "extracto": "Reglamento de Ejecución (UE) 2026/2714 de la Comisión, de 11 de diciembre de 2026, por el que se modifica el Reglamento de Ejecución (UE) 2024/251 en lo que respecta a la adición de números de acceso de cepa relativos a los preparados de Lactiplantibacillus plantarum CNCM I-3235, Pediococcus acidilactici CNCM I-3237, Pediococcus pentosaceus NCIMB 12455 y Acidipropionibacterium acidipropionici CNCM I-4661, así como de Lentilactobacillus hilgardii CNCM I-4785 y Lentilactobacillus buchneri CNCM I-4323/NCIMB 40788 como aditivos en los piensos para todas las especies animales"
+        }
+      ]
+    },
+    {
+      "id": "bienestar_sanidad_animal",
+      "etiqueta": "Bienestar animal y sanidad animal",
+      "items": [
+        {
+          "id": "boe-BOE-A-2026-25710",
+          "fuente": "BOE",
+          "tipo": "resolucion",
+          "titulo": "Resolución de 30 de noviembre de 2026, de la Dirección General de Sanidad de la Producción Agroalimentaria y Bienestar Animal, por la que se publica el Convenio con el Ayuntamiento de Barcelona, en materia de aplicación del Reglamento Delegado (UE) n.º 2026/131, de la Comisión, de 20 de enero de 2026, relativo a los desplazamientos de animales de compañía sin ánimo comercial, por el que se establece como centro designado autorizado, a efectos del control de entrada de animales de compañía por el Aeropuerto Josep Tarradellas-Barcelona-El Prat y el Puerto de Barcelona, al Centro de Acogida de Animales de Compañía de Barcelona.",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25710",
+          "fecha_publicacion": "2026-12-07",
+          "fecha_captura": "2026-12-15T07:14:41Z",
+          "temas": [
+            "bienestar_sanidad_animal"
+          ],
+          "terminos": [
+            "bienestar animal"
+          ],
+          "score": 18,
+          "extracto": "Resolución de 30 de noviembre de 2026, de la Dirección General de Sanidad de la Producción Agroalimentaria y Bienestar Animal, por la que se publica el Convenio con el Ayuntamiento de Barcelona, en materia de aplicación del Reglamento Delegado (UE) n.º 2026/131, de la Comisión, de 20 de enero de 2026, relativo a los desplazamientos de animales de compañía sin ánimo comercial, por el que se establece como centro designado autorizado, a efectos del control de entrada de animales de compañía por el Aeropuerto Josep Tarradellas-Barcelona-El Prat y el Puerto de Barcelona, al Centro de Acogida de Animales de Compañía de Barcelona."
+        }
+      ]
+    },
+    {
+      "id": "comercio_exterior",
+      "etiqueta": "Comercio exterior y aranceles",
+      "items": [
+        {
+          "id": "boe-BOE-A-2026-26109",
+          "fuente": "BOE",
+          "tipo": "real_decreto",
+          "titulo": "Real Decreto 1092/2026, de 10 de diciembre, por el que se modifica el Real Decreto 1427/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Registradores de la Propiedad.",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26109",
+          "fecha_publicacion": "2026-12-12",
+          "fecha_captura": "2026-12-15T07:14:41Z",
+          "temas": [
+            "comercio_exterior"
+          ],
+          "terminos": [
+            "arancel"
+          ],
+          "score": 10,
+          "extracto": "Real Decreto 1092/2026, de 10 de diciembre, por el que se modifica el Real Decreto 1427/1989, de 17 de noviembre, por el que se aprueba el Arancel de los Registradores de la Propiedad."
+        }
+      ]
+    }
+  ]
+}
