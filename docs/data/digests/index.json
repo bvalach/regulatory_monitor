@@ -1,6 +1,14 @@
 {
-  "ultimo": "2026-W24",
+  "ultimo": "2026-W52",
   "digests": [
+    {
+      "id": "2026-W52",
+      "desde": "2026-12-21",
+      "hasta": "2026-12-27",
+      "json": "data/digests/2026-W52.json",
+      "markdown_repo_path": "digests/2026-W52.md",
+      "items": 5
+    },
     {
       "id": "2026-W24",
       "desde": "2026-06-08",
